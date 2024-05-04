@@ -11,7 +11,8 @@ import org.springframework.web.bind.annotation.*
 @RestController
 class BookController {
     @Autowired
-    private lateinit var bookService: BookService
+    private lateinit var bookService1:
+ BookService
 
     @PostMapping("/books/new-book")
     fun addNewBook(@RequestBody request : NewBook):ResponseEntity<out NewBookResponse> {
